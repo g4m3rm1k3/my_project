@@ -1,0 +1,14 @@
+# Byte-compiled / cached files
+__pycache__/
+*.py[cod]
+
+# Virtual environment (loacl interpreter files)
+.venv/
+
+# Environment variables / secrets
+.env
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
